@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lancaster Business Insights is an independent student-led project exploring local businesses in Lancaster, Pennsylvania.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Lancaster Business Insights</title>
+  <style>
+    :root { color-scheme: light; --ink: #242925; --muted: #59615b; --green: #254936; --line: #e1e5df; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .container { width: min(100% - 44px, 780px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    header .container { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 22px; }
+    .brand { font-weight: 650; color: var(--green); text-decoration: none; font-size: 15px; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { text-decoration: none; font-size: 14px; color: var(--muted); }
+    a { color: var(--green); text-underline-offset: 4px; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 5px; }
+    .hero { padding: 68px 0 48px; }
+    .location { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+    h1 { font-size: clamp(34px, 6vw, 52px); font-weight: 650; color: var(--green); letter-spacing: -0.045em; line-height: 1.13; margin: 0 0 18px; max-width: 650px; }
+    .intro { font-size: 18px; color: var(--muted); max-width: 600px; margin: 0 0 22px; }
+    .button { display: inline-block; padding: 9px 16px; background: var(--green); color: white; font-size: 14px; font-weight: 600; text-decoration: none; border-radius: 4px; }
+    section:not(.hero) { padding: 30px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 21px; font-weight: 650; letter-spacing: -.025em; margin: 0 0 11px; }
+    p { margin: 0 0 13px; max-width: 650px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0; padding-left: 21px; }
+    li { margin-block: 5px; }
+    .contact { font-weight: 600; }
+    footer { border-top: 1px solid var(--line); padding: 23px 0 30px; color: var(--muted); font-size: 12px; }
+    footer p { margin-bottom: 3px; }
+    @media(max-width: 520px) { header .container { align-items: flex-start; flex-direction: column; gap: 10px; padding-block: 17px; } .hero { padding: 43px 0 34px; } section:not(.hero) { padding: 24px 0; } }
+  </style>
+</head>
+<body>
+  <header><div class="container">
+    <a class="brand" href="#home">Lancaster Business Insights</a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#focus">Focus</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main class="container" id="home">
+    <section class="hero" aria-labelledby="heading">
+      <p class="location">Lancaster, Pennsylvania</p>
+      <h1 id="heading">Lancaster Business Insights</h1>
+      <p class="intro">An independent student-led project exploring local businesses, the people behind them, and the decisions that shape their growth.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </section>
+    <section id="about">
+      <h2>About the project</h2>
+      <p>I'm Sohan Shrestha, a freshman at Franklin &amp; Marshall College with an interest in finance and business. I started this project to learn more about how businesses operate beyond the classroom and to connect with Lancaster's business community.</p>
+      <p>Through conversations with local business owners, I hope to better understand their experiences, challenges, and approaches to running a business.</p>
+    </section>
+    <section id="focus">
+      <h2>What I'm exploring</h2>
+      <ul>
+        <li>Local business stories and entrepreneurship</li>
+        <li>Business models, pricing, and financial decisions</li>
+        <li>Growth strategies and challenges facing small businesses</li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Let's connect</h2>
+      <p>I'm currently reaching out to local business owners and professionals for short, informal interviews. If you're interested in sharing your experience, I'd love to hear from you. Virtual and in-person conversations are both welcome.</p>
+      <a class="contact" href="https://www.linkedin.com/in/sohvn/" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn &rarr;</a>
+    </section>
+  </main>
+  <footer><div class="container">
+    <p>&copy; 2026 Lancaster Business Insights</p>
+    <p>An independent student project; not an official Franklin &amp; Marshall College initiative.</p>
+  </div></footer>
+</body>
+</html>
